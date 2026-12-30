@@ -67,6 +67,9 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 - **Third-party integrations**: [connectors.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/connectors.md); inspect the selected declaration and its schema/docs. Bind approved resources and secret names only; importing grants no capabilities or credentials.
 - **Local SDLC issue bootstrap**: [squad.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/squad.md)
 
+##  Important Notes:
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 Workflows may optionally include project tracking or coordination; consult the
 selected design prompt.
 
