@@ -10,6 +10,7 @@ on:
 permissions:
   contents: read
 strict: true
+model-routing: false
 checkout:
   fetch-depth: 1
 tools:
