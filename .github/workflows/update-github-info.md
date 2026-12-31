@@ -11,6 +11,7 @@ permissions:
   contents: read
 strict: true
 model-routing: false
+model: gpt-5.6-luna-free-auto
 checkout:
   fetch-depth: 1
 tools:
